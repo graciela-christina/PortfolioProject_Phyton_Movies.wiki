@@ -1,7 +1,7 @@
 Welcome to the PortfolioProject_Phyton_Movies wiki!
 
-# # # # # **Data Dictionary**
-# # # # # ***
+**Data Dictionary**
+
 
 
 budget: the budget of a movie. Some movies don't have this, so it appears as 0
